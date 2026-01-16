@@ -1,0 +1,20 @@
+# Librerías Python para el proyecto de análisis de planes de gobierno CR 2026-2030
+# Instalación: pip install -r requirements.txt
+
+# Manipulación de datos
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0  # Para leer/escribir archivos Excel
+
+# Análisis estadístico
+scipy>=1.10.0
+
+# Machine Learning y reducción dimensional
+scikit-learn>=1.3.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilidades
+jupyter>=1.0.0  # Opcional: para notebooks interactivos
